@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>O Guia Definitivo Para Comprar um Carro Usado Sem Cair em Golpes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600;9..144,700;9..144,900&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --black:#0d0d0f;
+    --ink:#1a1a1d;
+    --paper:#ffffff;
+    --paper-soft:#fafaf7;
+    --yellow:#ffc60b;
+    --yellow-deep:#f5a700;
+    --line:#ececec;
+    --gray:#6b6b70;
+    --radius:18px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Inter',sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.display{
+    font-family:'Fraunces',serif;
+    font-weight:700;
+    letter-spacing:-0.01em;
+    line-height:1.08;
+  }
+  .mono{
+    font-family:'JetBrains Mono',monospace;
+    letter-spacing:0.04em;
+    text-transform:uppercase;
+  }
+  img{max-width:100%;display:block;}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px;}
+  .section{padding:96px 0;}
+  @media (max-width:720px){
+    .section{padding:64px 0;}
+  }
+
+  /* ===== BUTTONS ===== */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    background:var(--yellow);
+    color:var(--black);
+    font-family:'Inter',sans-serif;
+    font-weight:800;
+    font-size:1.05rem;
+    padding:20px 38px;
+    border-radius:100px;
+    border:none;
+    text-decoration:none;
+    cursor:pointer;
+    box-shadow:0 10px 30px -8px rgba(255,198,11,0.55), 0 2px 0 rgba(0,0,0,0.05) inset;
+    transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+    text-align:center;
+  }
+  .btn:hover{
+    transform:translateY(-2px);
+    background:var(--yellow-deep);
+    box-shadow:0 14px 36px -8px rgba(255,198,11,0.7);
+  }
+  .btn-arrow{font-size:1.2rem;transition:transform .18s ease;}
+  .btn:hover .btn-arrow{transform:translateX(4px);}
+  .btn-wide{width:100%; max-width:480px;}
+
+  /* ===== HERO ===== */
+  .hero{
+    background:
+      radial-gradient(circle at 18% 18%, rgba(255,198,11,0.10), transparent 45%),
+      radial-gradient(circle at 85% 75%, rgba(255,198,11,0.06), transparent 50%),
+      linear-gradient(180deg, #0d0d0f 0%, #161618 100%);
+    color:#fff;
+    position:relative;
+    overflow:hidden;
+    padding:120px 0 110px;
+  }
+  .hero::before{
+    content:"";
+    position:absolute;inset:0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px);
+    background-size:64px 64px;
+    mask-image:linear-gradient(180deg, rgba(0,0,0,0.9), transparent 75%);
+    pointer-events:none;
+  }
+  .hero-grid{
+    position:relative;
+    display:grid;
+    grid-template-columns:1.15fr 0.85fr;
+    gap:64px;
+    align-items:center;
+  }
+  @media (max-width:860px){
+    .hero-grid{grid-template-columns:1fr; gap:48px;}
+    .hero{padding:88px 0 72px;}
+  }
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:10px;
+    font-size:0.78rem;
+    color:var(--yellow);
+    border:1px solid rgba(255,198,11,0.35);
+    background:rgba(255,198,11,0.07);
+    padding:8px 16px;
+    border-radius:100px;
+    margin-bottom:28px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:7px;height:7px;border-radius:50%;
+    background:var(--yellow);
+    box-shadow:0 0 0 4px rgba(255,198,11,0.18);
+  }
+  .hero h1{
+    font-size:clamp(2.4rem, 5.2vw, 3.85rem);
+    color:#fff;
+    margin-bottom:26px;
+  }
+  .hero h1 em{
+    font-style:italic;
+    color:var(--yellow);
+  }
+  .hero p.sub{
+    font-size:clamp(1.05rem, 1.6vw, 1.25rem);
+    color:#c7c7cc;
+    max-width:560px;
+    margin-bottom:40px;
+  }
+  .hero-proof{
+    display:flex;
+    gap:28px;
+    margin-top:44px;
+    flex-wrap:wrap;
+  }
+  .hero-proof div{
+    display:flex;flex-direction:column;
+  }
+  .hero-proof strong{
+    font-family:'Fraunces',serif;
+    font-size:1.7rem;
+    color:#fff;
+  }
+  .hero-proof span{
+    font-size:0.82rem;
+    color:#9a9aa0;
+  }
+
+  /* hero visual: stylized dashboard / odometer card */
+  .hero-visual{
+    position:relative;
+    background:linear-gradient(160deg, #1c1c20 0%, #121214 100%);
+    border:1px solid rgba(255,255,255,0.08);
+    border-radius:24px;
+    padding:36px;
+    box-shadow:0 30px 80px -30px rgba(0,0,0,0.7);
+  }
+  .hero-visual::before{
+    content:"";
+    position:absolute;top:-1px;left:24px;right:24px;height:1px;
+    background:linear-gradient(90deg, transparent, rgba(255,198,11,0.6), transparent);
+  }
+  .odometer-label{
+    font-size:0.72rem;color:#9a9aa0;margin-bottom:6px;
+  }
+  .odometer{
+    font-family:'JetBrains Mono',monospace;
+    font-size:2.6rem;
+    font-weight:700;
+    color:var(--yellow);
+    letter-spacing:0.06em;
+    margin-bottom:30px;
+    display:flex;
+    align-items:baseline;
+    gap:8px;
+  }
+  .odometer .strike{
+    text-decoration:line-through;
+    color:#55555c;
+    font-size:1.4rem;
+  }
+  .hero-checklist{list-style:none;display:flex;flex-direction:column;gap:14px;}
+  .hero-checklist li{
+    display:flex;align-items:flex-start;gap:12px;
+    font-size:0.92rem;color:#d6d6da;
+    padding-bottom:14px;
+    border-bottom:1px solid rgba(255,255,255,0.06);
+  }
+  .hero-checklist li:last-child{border-bottom:none;padding-bottom:0;}
+  .check{
+    flex:none;width:20px;height:20px;border-radius:6px;
+    background:rgba(255,198,11,0.12);
+    border:1px solid rgba(255,198,11,0.4);
+    color:var(--yellow);
+    display:flex;align-items:center;justify-content:center;
+    font-size:0.7rem;font-weight:800;
+    margin-top:1px;
+  }
+
+  /* ===== SECTION HEADERS ===== */
+  .section-head{
+    text-align:center;
+    max-width:680px;
+    margin:0 auto 56px;
+  }
+  .section-head .mono{
+    color:var(--yellow-deep);
+    font-size:0.78rem;
+    font-weight:700;
+    display:block;
+    margin-bottom:14px;
+  }
+  .section-head h2{
+    font-size:clamp(1.9rem, 4vw, 2.7rem);
+    color:var(--black);
+  }
+  .section-head p{
+    color:var(--gray);
+    font-size:1.05rem;
+    margin-top:16px;
+  }
+
+  /* ===== DOR SECTION ===== */
+  .pain{
+    background:var(--paper-soft);
+    position:relative;
+  }
+  .pain-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(210px, 1fr));
+    gap:20px;
+  }
+  .pain-card{
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:30px 26px;
+    transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+  }
+  .pain-card:hover{
+    transform:translateY(-4px);
+    box-shadow:0 16px 40px -20px rgba(0,0,0,0.18);
+    border-color:#f0e0b0;
+  }
+  .pain-icon{
+    width:48px;height:48px;
+    border-radius:12px;
+    background:#fff4d6;
+    display:flex;align-items:center;justify-content:center;
+    margin-bottom:18px;
+    color:var(--yellow-deep);
+  }
+  .pain-card h3{
+    font-size:1.08rem;
+    font-weight:700;
+    font-family:'Inter',sans-serif;
+    margin-bottom:8px;
+  }
+  .pain-card p{
+    color:var(--gray);
+    font-size:0.92rem;
+  }
+
+  /* ===== BENEFICIOS ===== */
+  .benefits-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));
+    gap:22px;
+  }
+  .benefit-card{
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:32px 28px;
+    background:#fff;
+    position:relative;
+    transition:transform .2s ease, box-shadow .2s ease;
+  }
+  .benefit-card:hover{
+    transform:translateY(-4px);
+    box-shadow:0 20px 48px -24px rgba(0,0,0,0.2);
+  }
+  .benefit-icon{
+    width:52px;height:52px;border-radius:14px;
+    background:var(--black);
+    color:var(--yellow);
+    display:flex;align-items:center;justify-content:center;
+    font-size:1.3rem;
+    margin-bottom:20px;
+    font-weight:800;
+  }
+  .benefit-card h3{
+    font-family:'Inter',sans-serif;
+    font-weight:700;
+    font-size:1.05rem;
+    margin-bottom:8px;
+  }
+  .benefit-card p{
+    color:var(--gray);
+    font-size:0.92rem;
+  }
+
+  /* ===== BONUS ===== */
+  .bonus{
+    background:var(--black);
+    color:#fff;
+    position:relative;
+    overflow:hidden;
+  }
+  .bonus::before{
+    content:"";
+    position:absolute;top:-30%;right:-10%;
+    width:480px;height:480px;
+    background:radial-gradient(circle, rgba(255,198,11,0.18), transparent 70%);
+  }
+  .bonus .section-head h2{color:#fff;}
+  .bonus .section-head .mono{color:var(--yellow);}
+  .bonus .section-head p{color:#b6b6bc;}
+  .bonus-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));
+    gap:24px;
+    position:relative;
+  }
+  .bonus-card{
+    background:#18181b;
+    border:1px solid rgba(255,255,255,0.08);
+    border-radius:var(--radius);
+    padding:36px 32px;
+    position:relative;
+  }
+  .bonus-tag{
+    position:absolute;top:24px;right:24px;
+    background:var(--yellow);
+    color:var(--black);
+    font-size:0.7rem;
+    font-weight:800;
+    padding:6px 14px;
+    border-radius:100px;
+    letter-spacing:0.06em;
+  }
+  .bonus-emoji{
+    font-size:2.2rem;
+    margin-bottom:20px;
+    display:block;
+  }
+  .bonus-card h3{
+    font-family:'Inter',sans-serif;
+    font-size:1.15rem;
+    font-weight:700;
+    margin-bottom:10px;
+    max-width:80%;
+  }
+  .bonus-card p{
+    color:#a6a6ad;
+    font-size:0.92rem;
+  }
+
+  /* ===== COMPARACAO ===== */
+  .compare-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:24px;
+  }
+  @media (max-width:680px){
+    .compare-grid{grid-template-columns:1fr;}
+  }
+  .compare-card{
+    border-radius:var(--radius);
+    padding:36px 32px;
+  }
+  .compare-card.before{
+    background:#fbf6f0;
+    border:1px solid #f0e3d3;
+  }
+  .compare-card.after{
+    background:#fffbe9;
+    border:1px solid #ffe9a3;
+  }
+  .compare-card h3{
+    font-family:'Inter',sans-serif;
+    font-size:1.05rem;
+    font-weight:800;
+    margin-bottom:22px;
+    display:flex;align-items:center;gap:10px;
+  }
+  .compare-list{list-style:none;display:flex;flex-direction:column;gap:16px;}
+  .compare-list li{
+    display:flex;align-items:flex-start;gap:12px;
+    font-size:0.96rem;
+  }
+  .compare-card.before .compare-list li::before{content:"✕";color:#c0392b;font-weight:800;flex:none;}
+  .compare-card.after .compare-list li::before{content:"✓";color:#2c7a3f;font-weight:800;flex:none;}
+
+  /* ===== FAQ ===== */
+  .faq-list{
+    max-width:760px;
+    margin:0 auto;
+    display:flex;flex-direction:column;gap:14px;
+  }
+  .faq-item{
+    border:1px solid var(--line);
+    border-radius:14px;
+    overflow:hidden;
+    background:#fff;
+  }
+  .faq-q{
+    width:100%;
+    text-align:left;
+    background:none;
+    border:none;
+    padding:22px 26px;
+    font-family:'Inter',sans-serif;
+    font-weight:700;
+    font-size:1rem;
+    cursor:pointer;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:16px;
+    color:var(--ink);
+  }
+  .faq-q .icon{
+    flex:none;
+    width:28px;height:28px;border-radius:50%;
+    background:var(--paper-soft);
+    display:flex;align-items:center;justify-content:center;
+    font-size:1.1rem;
+    transition:transform .25s ease, background .25s ease;
+  }
+  .faq-item[open] .faq-q .icon{
+    background:var(--yellow);
+    transform:rotate(45deg);
+  }
+  .faq-a{
+    padding:0 26px 22px;
+    color:var(--gray);
+    font-size:0.95rem;
+  }
+
+  /* ===== OFERTA ===== */
+  .offer{
+    background:linear-gradient(180deg, #fffdf5 0%, #fff 100%);
+  }
+  .offer-card{
+    max-width:620px;
+    margin:0 auto;
+    text-align:center;
+    border:1px solid var(--line);
+    border-radius:28px;
+    padding:56px 40px;
+    background:#fff;
+    box-shadow:0 30px 70px -40px rgba(0,0,0,0.25);
+    position:relative;
+  }
+  .offer-badge{
+    position:absolute;top:-18px;left:50%;
+    transform:translateX(-50%);
+    background:var(--black);
+    color:var(--yellow);
+    font-size:0.75rem;
+    font-weight:800;
+    padding:8px 22px;
+    border-radius:100px;
+    letter-spacing:0.06em;
+  }
+  .offer-prices{
+    display:flex;
+    align-items:baseline;
+    justify-content:center;
+    gap:18px;
+    margin:32px 0 8px;
+    flex-wrap:wrap;
+  }
+  .offer-old{
+    font-size:1.3rem;
+    color:#b3b3b8;
+    text-decoration:line-through;
+    font-family:'JetBrains Mono',monospace;
+  }
+  .offer-new{
+    font-family:'Fraunces',serif;
+    font-weight:800;
+    font-size:clamp(2.6rem, 7vw, 3.6rem);
+    color:var(--black);
+  }
+  .offer-new span{
+    font-size:1.4rem;
+    vertical-align:super;
+  }
+  .offer-sub{
+    color:var(--gray);
+    font-size:0.95rem;
+    margin-bottom:36px;
+  }
+  .offer-note{
+    margin-top:24px;
+    font-size:0.85rem;
+    color:var(--gray);
+  }
+  .offer-tagline{
+    font-family:'Fraunces',serif;
+    font-style:italic;
+    font-size:1.15rem;
+    color:var(--ink);
+    margin:28px auto 0;
+    max-width:480px;
+  }
+
+  /* ===== FOOTER ===== */
+  footer{
+    background:var(--black);
+    color:#8c8c92;
+    text-align:center;
+    padding:48px 24px;
+    font-size:0.85rem;
+  }
+  footer strong{color:#fff;}
+  .footer-mark{
+    display:inline-flex;align-items:center;gap:8px;
+    font-family:'Fraunces',serif;
+    color:#fff;
+    font-size:1.05rem;
+    margin-bottom:16px;
+  }
+  .footer-mark .dot{
+    width:9px;height:9px;border-radius:50%;background:var(--yellow);
+  }
+
+  /* sticky mobile CTA */
+  .sticky-cta{
+    position:fixed;
+    bottom:0;left:0;right:0;
+    background:rgba(13,13,15,0.92);
+    backdrop-filter:blur(10px);
+    padding:14px 16px;
+    display:none;
+    z-index:50;
+    border-top:1px solid rgba(255,255,255,0.08);
+  }
+  @media (max-width:760px){
+    .sticky-cta{display:flex;justify-content:center;}
+    body{padding-bottom:74px;}
+  }
+  .sticky-cta .btn{padding:14px 28px;font-size:0.95rem;width:100%;max-width:360px;}
+
+  /* fade-in on scroll */
+  .reveal{
+    opacity:0;
+    transform:translateY(24px);
+    transition:opacity .7s ease, transform .7s ease;
+  }
+  .reveal.visible{
+    opacity:1;
+    transform:translateY(0);
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow mono">Guia digital · acesso imediato</div>
+      <h1>O erro de <em>5 minutos</em> que pode fazer você perder milhares de reais ao comprar um carro usado.</h1>
+      <p class="sub">Aprenda a identificar golpes, problemas ocultos e negociar como um especialista — mesmo sem entender nada de mecânica.</p>
+      <a href="https://pay.cakto.com.br/coj9bfw_926682" target="_blank" rel="noopener noreferrer" class="btn">QUERO PROTEGER MEU DINHEIRO AGORA <span class="btn-arrow">→</span></a>
+      <div class="hero-proof">
+        <div>
+          <strong>+40 pontos</strong>
+          <span>de verificação no checklist</span>
+        </div>
+        <div>
+          <strong>100% digital</strong>
+          <span>acesso imediato após a compra</span>
+        </div>
+        <div>
+          <strong>2 bônus</strong>
+          <span>inclusos sem custo extra</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="odometer-label mono">Risco real ao comprar sem inspeção</div>
+      <div class="odometer">R$ 8.400 <span class="strike">prejuízo médio</span></div>
+      <ul class="hero-checklist">
+        <li><span class="check">✓</span> Histórico de quilometragem verificado</li>
+        <li><span class="check">✓</span> Documentação cruzada e validada</li>
+        <li><span class="check">✓</span> Sinais de colisão e recuperação identificados</li>
+        <li><span class="check">✓</span> Roteiro de negociação ponto a ponto</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DOR ================= -->
+<section class="pain section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="mono">Antes de assinar qualquer papel</span>
+      <h2>O que está em jogo na hora de comprar</h2>
+      <p>São esses os medos que travam — e arruínam — quem compra um carro usado sem preparo.</p>
+    </div>
+    <div class="pain-grid">
+      <div class="pain-card reveal">
+        <div class="pain-icon">⚠</div>
+        <h3>Carro batido e mal reparado</h3>
+        <p>Funilaria malfeita escondida sob tinta nova, prestes a virar problema estrutural.</p>
+      </div>
+      <div class="pain-card reveal">
+        <div class="pain-icon">⟲</div>
+        <h3>Quilometragem adulterada</h3>
+        <p>Painel "zerado" para esconder o desgaste real do motor e da suspensão.</p>
+      </div>
+      <div class="pain-card reveal">
+        <div class="pain-icon">📄</div>
+        <h3>Documentação irregular</h3>
+        <p>Pendências, restrições ou histórico que travam a transferência depois da compra.</p>
+      </div>
+      <div class="pain-card reveal">
+        <div class="pain-icon">🤝</div>
+        <h3>Golpes de intermediários</h3>
+        <p>Anúncios falsos, sinal pago antecipado e vendedores que somem após o depósito.</p>
+      </div>
+      <div class="pain-card reveal">
+        <div class="pain-icon">🔧</div>
+        <h3>Gastos na oficina logo após a compra</h3>
+        <p>Peças e sistemas que "do nada" precisam de troca semanas depois da entrega.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BENEFICIOS ================= -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="mono">Conteúdo do guia</span>
+      <h2>O que você aprenderá</h2>
+      <p>Um passo a passo direto, prático e fácil de aplicar — mesmo na primeira compra.</p>
+    </div>
+    <div class="benefits-grid">
+      <div class="benefit-card reveal">
+        <div class="benefit-icon">✓</div>
+        <h3>Como identificar golpes</h3>
+        <p>Os sinais de alerta em anúncios, conversas e visitas que indicam que algo não está certo.</p>
+      </div>
+      <div class="benefit-card reveal">
+        <div class="benefit-icon">✓</div>
+        <h3>Como verificar documentos</h3>
+        <p>Quais certidões e consultas fazer antes de fechar negócio, e onde encontrá-las.</p>
+      </div>
+      <div class="benefit-card reveal">
+        <div class="benefit-icon">✓</div>
+        <h3>Como descobrir carros recuperados</h3>
+        <p>Como cruzar informações para identificar veículos de sinistro ou leilão sem aviso.</p>
+      </div>
+      <div class="benefit-card reveal">
+        <div class="benefit-icon">✓</div>
+        <h3>Quilometragem adulterada</h3>
+        <p>Os sinais físicos e documentais que revelam um odômetro "ajustado".</p>
+      </div>
+      <div class="benefit-card reveal">
+        <div class="benefit-icon">✓</div>
+        <h3>Como negociar melhor</h3>
+        <p>Argumentos e momentos certos para reduzir o preço com base em achados reais.</p>
+      </div>
+      <div class="benefit-card reveal">
+        <div class="benefit-icon">✓</div>
+        <h3>Checklist completo para a visita</h3>
+        <p>Um roteiro impresso, item por item, para levar e seguir durante a inspeção.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BONUS ================= -->
+<section class="bonus section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="mono">Inclusos na sua compra</span>
+      <h2>Dois bônus para você ir além do guia</h2>
+      <p>Material extra para aplicar o conhecimento na prática, sem custo adicional.</p>
+    </div>
+    <div class="bonus-grid">
+      <div class="bonus-card reveal">
+        <span class="bonus-tag">GRÁTIS</span>
+        <span class="bonus-emoji">📋</span>
+        <h3>Planilha profissional de inspeção</h3>
+        <p>Modelo editável para registrar cada ponto verificado durante a visita ao carro.</p>
+      </div>
+      <div class="bonus-card reveal">
+        <span class="bonus-tag">GRÁTIS</span>
+        <span class="bonus-emoji">🚗</span>
+        <h3>Lista dos carros usados mais confiáveis do Brasil</h3>
+        <p>Modelos com melhor histórico de durabilidade e custo de manutenção.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= COMPARACAO ================= -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="mono">A diferença na prática</span>
+      <h2>Antes e depois do guia</h2>
+    </div>
+    <div class="compare-grid">
+      <div class="compare-card before reveal">
+        <h3>Sem o guia</h3>
+        <ul class="compare-list">
+          <li>Comprar no escuro, confiando apenas na palavra do vendedor</li>
+          <li>Alto risco de prejuízo com reparos inesperados</li>
+          <li>Insegurança durante toda a negociação</li>
+        </ul>
+      </div>
+      <div class="compare-card after reveal">
+        <h3>Com o guia</h3>
+        <ul class="compare-list">
+          <li>Compra consciente, com cada item verificado</li>
+          <li>Mais segurança para fechar negócio com confiança</li>
+          <li>Economia real evitando armadilhas comuns</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="section" style="background:var(--paper-soft);">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="mono">Tire suas dúvidas</span>
+      <h2>Perguntas frequentes</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item reveal">
+        <summary class="faq-q">Serve para quem não entende de mecânica? <span class="icon">+</span></summary>
+        <p class="faq-a">Sim. O guia foi escrito em linguagem simples, sem termos técnicos complicados, para que qualquer pessoa consiga aplicar o checklist na prática.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary class="faq-q">O acesso é imediato? <span class="icon">+</span></summary>
+        <p class="faq-a">Sim. Após a confirmação do pagamento, você recebe o link de acesso para baixar o material na hora.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary class="faq-q">Recebo em PDF? <span class="icon">+</span></summary>
+        <p class="faq-a">Sim, o guia e os bônus são enviados em formato PDF, prontos para ler no celular, tablet ou computador, e para imprimir se preferir.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary class="faq-q">Funciona para qualquer carro usado? <span class="icon">+</span></summary>
+        <p class="faq-a">Sim. Os princípios de verificação, documentação e negociação se aplicam a carros de qualquer marca, modelo ou ano.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary class="faq-q">Como recebo o material? <span class="icon">+</span></summary>
+        <p class="faq-a">Por e-mail, com um link de download direto, enviado automaticamente após a confirmação do pagamento.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= OFERTA ================= -->
+<section class="offer section" id="oferta">
+  <div class="wrap">
+    <div class="offer-card reveal">
+      <span class="offer-badge mono">Oferta de lançamento</span>
+      <h2 style="font-size:1.6rem;">Garanta seu acesso agora</h2>
+      <div class="offer-prices">
+        <span class="offer-old">De R$ 97,00</span>
+        <span class="offer-new"><span>R$</span> 9,99</span>
+      </div>
+      <p class="offer-sub">Pagamento único · acesso imediato · sem mensalidades</p>
+      <a href="https://pay.cakto.com.br/coj9bfw_926682" target="_blank" rel="noopener noreferrer" class="btn btn-wide">QUERO MEU EBOOK AGORA <span class="btn-arrow">→</span></a>
+      <p class="offer-tagline">"Um único erro pode custar milhares de reais. Este guia custa menos que um tanque de combustível."</p>
+      <p class="offer-note">Inclui os 2 bônus: Planilha de Inspeção e Lista dos Carros Mais Confiáveis</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="footer-mark"><span class="dot"></span> Guia do Comprador Inteligente</div>
+  <p>Produto 100% digital. Acesso enviado após a confirmação do pagamento.</p>
+  <p style="margin-top:8px;">© 2026 — Todos os direitos reservados.</p>
+</footer>
+
+<!-- ================= STICKY MOBILE CTA ================= -->
+<div class="sticky-cta">
+  <a href="https://pay.cakto.com.br/coj9bfw_926682" target="_blank" rel="noopener noreferrer" class="btn">QUERO MEU EBOOK AGORA</a>
+</div>
+
+<script>
+  const els = document.querySelectorAll('.reveal');
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        obs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  els.forEach(el => obs.observe(el));
+</script>
+
+</body>
+</html>
